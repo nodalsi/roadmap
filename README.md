@@ -1,4 +1,4 @@
-<p align="center"><img src="media/nodal-roadmap.png" alt="The Nodal roadmap as a rail with four phases: 01 Now (you are here), 02 At launch, 03 Right after launch, 04 Later." width="100%"></p>
+<p align="center"><img src="media/roadmap.webp" alt="Screenshot of the roadmap on nodaltrace.si: "What comes next." and four phases: 01 Now (you are here), 02 At launch, 03 Right after launch, 04 Later, with the Open Agent Network." width="100%"></p>
 
 # Roadmap
 
