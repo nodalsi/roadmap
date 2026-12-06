@@ -1,3 +1,5 @@
+<p align="center"><img src="media/nodal-roadmap.png" alt="The Nodal roadmap as a rail with four phases: 01 Now (you are here), 02 At launch, 03 Right after launch, 04 Later." width="100%"></p>
+
 # Roadmap
 
 *The order Nodal ships in, one phase at a time.*
