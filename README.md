@@ -1,18 +1,26 @@
-<p align="center"><img src="media/roadmap.webp" alt="Screenshot of the roadmap on nodaltrace.si: "What comes next." and four phases: 01 Now (you are here), 02 At launch, 03 Right after launch, 04 Later, with the Open Agent Network." width="100%"></p>
+<p align="center"><img src="media/roadmap.webp" alt="Screenshot of the roadmap on nodaltrace.si: &quot;What comes next.&quot; and one numbered sequence from 01 nodaltrace.si to the Open Agent Network, each item with its status." width="100%"></p>
 
 # Roadmap
 
-*The order Nodal ships in, one phase at a time.*
+*The order Nodal ships in.*
 
 [nodaltrace.si](https://nodaltrace.si) &nbsp;·&nbsp; [X @Nodaltracesi](https://x.com/Nodaltracesi) &nbsp;·&nbsp; [Telegram](https://t.me/nodalportal)
 
-**01 · Now.** nodaltrace.si and the community on X and Telegram are live. Trace is shown as a concept.
-
-**02 · At launch.** Nodal goes live on Robinhood Chain.
-
-**03 · Right after launch.** Trace opens, then Nodal MCP, Nodal Guard and the signing page.
-
-**04 · Later.** The agents one at a time, the Nodal app (Trace, your agents and your systems in one place), more building blocks and chains, and the Open Agent Network, where anyone can build agents on Nodal MCP.
+| | What | Status |
+|---|---|---|
+| 01 | nodaltrace.si | Live |
+| 02 | Community on X and Telegram | Live |
+| 03 | Trace, shown as a concept | In development |
+| 04 | Nodal goes live on Robinhood Chain | Planned |
+| 05 | Trace opens | In development |
+| 06 | Nodal MCP | Built |
+| 07 | Nodal Guard | Built |
+| 08 | Signing page | Built |
+| 09 | More building blocks | Planned |
+| 10 | More chains | Planned |
+| 11 | The Nodal app: Trace, your agents and your systems in one place | Planned |
+| 12 | Open Agent Network: anyone can build agents on Nodal MCP | Planned |
+| 13 | The agents, in order after Trace: Atlas, then Hedge and Depth, then Nexus, then Forge | Planned |
 
 Each part moves to Live the day it ships.
 
