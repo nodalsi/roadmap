@@ -1,4 +1,4 @@
-<p align="center"><img src="media/roadmap.webp" alt="Screenshot of the roadmap on nodaltrace.si: &quot;What comes next.&quot; and one numbered sequence from 01 nodaltrace.si to the Open Agent Network, each item with its status." width="100%"></p>
+<p align="center"><img src="media/roadmap.webp" alt="Screenshot of the roadmap on nodaltrace.si: &quot;What comes next.&quot; and twelve numbered steps, from 01 Website &amp; community and 02 Trace Agent concept (the current point) to the five Nodal agents, the Nodal app and 12 Open Agent Network, each with its role and status." width="100%"></p>
 
 # Roadmap
 
@@ -6,21 +6,20 @@
 
 [nodaltrace.si](https://nodaltrace.si) &nbsp;·&nbsp; [X @Nodaltracesi](https://x.com/Nodaltracesi) &nbsp;·&nbsp; [Telegram](https://t.me/nodalportal)
 
-| | What | Status |
-|---|---|---|
-| 01 | nodaltrace.si | Live |
-| 02 | Community on X and Telegram | Live |
-| 03 | Trace, shown as a concept | In development |
-| 04 | Nodal goes live on Robinhood Chain | Planned |
-| 05 | Trace opens | In development |
-| 06 | Nodal MCP | Built |
-| 07 | Nodal Guard | Built |
-| 08 | Signing page | Built |
-| 09 | More building blocks | Planned |
-| 10 | More chains | Planned |
-| 11 | The Nodal app: Trace, your agents and your systems in one place | Planned |
-| 12 | Open Agent Network: anyone can build agents on Nodal MCP | Planned |
-| 13 | The agents, in order after Trace: Atlas, then Hedge and Depth, then Nexus, then Forge | Planned |
+| | What | | Status |
+|---|---|---|---|
+| 01 | **Website & community** | Live today | Live |
+| 02 | **Trace Agent concept** | Shown on nodaltrace.si | In development |
+| 03 | **Trace Agent** | Builds your plan. You sign it. | In development |
+| 04 | **Nodal MCP** | One connection to 108 projects | Built |
+| 05 | **Nodal Guard** | Checks every step before you sign | Built |
+| 06 | **Atlas Agent** | Finds opportunities for you | Planned |
+| 07 | **Hedge Agent** | Protects your positions | Planned |
+| 08 | **Depth Agent** | Finds the best route for every trade | Planned |
+| 09 | **Nexus Agent** | Leads all the other agents | Planned |
+| 10 | **Forge Agent** | Builds new products on-chain | Planned |
+| 11 | **Nodal app** | Your agents and systems in one place | Planned |
+| 12 | **Open Agent Network** | Anyone can build agents on Nodal MCP | Planned |
 
 Each part moves to Live the day it ships.
 
