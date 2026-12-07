@@ -1,4 +1,4 @@
-<p align="center"><img src="media/roadmap.webp" alt="Screenshot of the roadmap on nodaltrace.si: &quot;What comes next.&quot; and twelve numbered steps, from 01 Website &amp; community and 02 Trace Agent concept (the current point) to the five Nodal agents, the Nodal app and 12 Open Agent Network, each with its role and status." width="100%"></p>
+<p align="center"><img src="media/roadmap.webp" alt="Screenshot of the roadmap on nodaltrace.si: &quot;What comes next.&quot; and thirteen numbered steps, from 01 Website &amp; community and 02 Trace Agent concept (the current point) to the five Nodal agents, Nodal Vault, the Nodal app and 13 Open Agent Network, each with its role and status." width="100%"></p>
 
 # Roadmap
 
@@ -18,8 +18,9 @@
 | 08 | **Depth Agent** | Finds the best route for every trade | Planned |
 | 09 | **Nexus Agent** | Leads all the other agents | Planned |
 | 10 | **Forge Agent** | Builds new products on-chain | Planned |
-| 11 | **Nodal app** | Your agents and systems in one place | Planned |
-| 12 | **Open Agent Network** | Anyone can build agents on Nodal MCP | Planned |
+| 11 | **Nodal Vault** | Coming soon | Planned |
+| 12 | **Nodal app** | Your agents and systems in one place | Planned |
+| 13 | **Open Agent Network** | Anyone can build agents on Nodal MCP | Planned |
 
 Each part moves to Live the day it ships.
 
